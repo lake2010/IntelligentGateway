@@ -1,0 +1,40 @@
+{
+  "TPWebSocketServer": {
+    "IPAddress": "ws://172.16.3.200",
+    "Port": "8800"
+  },
+  "IGWebSocketServer": {
+    "IPAddress": "ws://172.16.3.200",
+    "Port": "5000"
+  },
+  "IGTCPServer": {
+    "IPAddress": "172.16.3.200",
+    "Port": "8011"
+  },
+  "IGSerialPort": {
+    "PortName": "COM11",
+    "BaudRate": "19200",
+    "Parity": "NONE",
+    "DataBits": "8",
+    "StopBits": "1",
+    "MachineType": "5",
+    "DeviceId": "yt23"
+  },
+  "SMLIGSerialPort": {
+    "PortName": "COM22",
+    "BaudRate": "9600",
+    "Parity": "NONE",
+    "DataBits": "8",
+    "StopBits": "1",
+    "MachineType": null,
+    "DeviceId": null
+  },
+  "SignPoint": {
+    "ClearTime": "120",
+    "ControlClearTime": "30"
+  },
+  "DebugWebSocketServer": {
+    "IPAddress": "ws://172.16.3.200",
+    "Port": "8901"
+  }
+}

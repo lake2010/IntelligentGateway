@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<MachineInfo>
+	<Machine>
+		<Type>1</Type>
+		<MachineName>麦驰</MachineName>
+	</Machine>
+	<Machine>
+		<Type>2</Type>
+		<MachineName>方星-刷卡器</MachineName>
+	</Machine>
+	<Machine>
+		<Type>3</Type>
+		<MachineName>方星-第三方</MachineName>
+	</Machine>
+	<Machine>
+		<Type>4</Type>
+		<MachineName>雄安金茂府</MachineName>
+	</Machine>
+	<Machine>
+		<Type>5</Type>
+		<MachineName>南京麦驰</MachineName>
+	</Machine>
+</MachineInfo>

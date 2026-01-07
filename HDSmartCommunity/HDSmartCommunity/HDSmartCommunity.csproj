@@ -1,0 +1,89 @@
+
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <UserSecretsId>f4726b64-df58-4022-a4c8-01b443941aa0</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="FakesAssemblies\**" />
+    <Content Remove="FakesAssemblies\**" />
+    <EmbeddedResource Remove="FakesAssemblies\**" />
+    <None Remove="FakesAssemblies\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="EquipmentServer.sln" />
+    <None Include="wwwroot\fonts\fontello.8d4a4e6f.woff2" />
+    <None Include="wwwroot\img\fontello.9354499c.svg" />
+    <None Include="wwwroot\js\app.3a11ffa9.js" />
+    <None Include="wwwroot\js\chunk-0b3d44e9.df7bdbb8.js" />
+    <None Include="wwwroot\js\chunk-0d96dbd6.9ad2cd4b.js" />
+    <None Include="wwwroot\js\chunk-15ad704c.8901d04a.js" />
+    <None Include="wwwroot\js\chunk-2abc86c6.7a5431d0.js" />
+    <None Include="wwwroot\js\chunk-2d230834.9c7f6c73.js" />
+    <None Include="wwwroot\js\chunk-33802f63.66cd4391.js" />
+    <None Include="wwwroot\js\chunk-3766efdf.64627d2c.js" />
+    <None Include="wwwroot\js\chunk-52ed2bc1.51e2823e.js" />
+    <None Include="wwwroot\js\chunk-5f23e7dc.5d04a119.js" />
+    <None Include="wwwroot\js\chunk-64679295.07108f54.js" />
+    <None Include="wwwroot\js\chunk-65799089.33736e32.js" />
+    <None Include="wwwroot\js\chunk-6c36afd0.f3a9361b.js" />
+    <None Include="wwwroot\js\chunk-6f725295.5319ab00.js" />
+    <None Include="wwwroot\js\chunk-7fcaad64.74a81fff.js" />
+    <None Include="wwwroot\js\chunk-9ccc2bd0.aa9e37e8.js" />
+    <None Include="wwwroot\js\chunk-9e9e0156.c8abde21.js" />
+    <None Include="wwwroot\js\chunk-adb8b0a0.6d0984f4.js" />
+    <None Include="wwwroot\js\chunk-b178980e.47c4a48e.js" />
+    <None Include="wwwroot\js\chunk-cfffbf08.3cd95203.js" />
+    <None Include="wwwroot\js\chunk-db225d94.06f05904.js" />
+    <None Include="wwwroot\js\chunk-dddb4efa.40c5edff.js" />
+    <None Include="wwwroot\js\chunk-e2e2b866.eaf75191.js" />
+    <None Include="wwwroot\js\chunk-eb41b05a.c9f5efaa.js" />
+    <None Include="wwwroot\js\chunk-elementUI.9bd82263.js" />
+    <None Include="wwwroot\js\chunk-f0c20084.65e36be0.js" />
+    <None Include="wwwroot\js\chunk-libs.f361fbf2.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspose.Cells" Version="21.7.0" />
+    <PackageReference Include="CouchbaseNetClient" Version="3.4.11" />
+    <PackageReference Include="EPPlus" Version="5.7.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="3.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="3.0.1" />
+    <PackageReference Include="Microsoft.QualityTools.Testing.Fakes" Version="16.11.230815" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="3.1.5" />
+    <PackageReference Include="MQTTnet" Version="3.0.11" />
+    <PackageReference Include="NPOI" Version="2.6.2" />
+    <PackageReference Include="Quartz" Version="3.3.3" />
+    <PackageReference Include="System.IO.Ports" Version="5.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\DataBase\" />
+    <Folder Include="wwwroot\layui\css\新文件夹\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="MQTTnet">
+      <HintPath>C:\Users\Administrator\Desktop\MQTTnet.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\DevState\bin\Debug\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="wwwroot\DataBase\HDData.db">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <AdditionalDesignTimeBuildInput Remove="FakesAssemblies\**" />
+  </ItemGroup>
+
+  <ProjectExtensions><VisualStudio><UserProperties appsettings_1json__JsonSchema="" /></VisualStudio></ProjectExtensions>
+
+</Project>

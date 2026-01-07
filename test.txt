@@ -1,0 +1,249 @@
+##########################
+{
+"method": "queryInfo", "req_id": 1, 
+}  
+------------------------------------------------
+{
+	"data": [{
+		"stateIntervalTime": 60,
+		"deviceID": "123456",
+		"deviceIP": "192.168.1.100",
+		"devDateTime": "2024-04-03 11:00:00",
+		"deviceState": 1,
+		"errNO": 0,
+		"liftMode": 0,
+		"eventReportEnabled": 0,
+		"devRestart": 0
+	}, {
+		"stateIntervalTime": 10,
+		"deviceID": "787890",
+		"deviceIP": "192.168.1.101",
+		"devDateTime": "2024-12-31 11:00:00",
+		"deviceState": 0,
+		"errNO": 1,
+		"liftMode": 1,
+		"eventReportEnabled": 0,
+		"devRestart": 0
+	}],
+	"req_id": 1,
+	"method": "queryInfo",
+	"code": 0,
+	"msg": "success"
+}
+##########################
+{
+	"method": "setParameter",
+	"data": [{
+			"deviceId": "1",
+			"liftMode": 1,
+			"eventReportEnabled": 1,
+			"stateIntervalTime": 60,
+			"devRestart": 0
+		}
+	],
+	"req_id": 2
+}
+------------------------------------------------
+{
+	"data": [{
+		"deviceID": "00000001",
+		"errNO": 0
+	}, {
+		"deviceID": "00000002",
+		"errNO": 0
+	}],
+	"req_id": 2,
+	"method": "setParameter",
+	"code": 0,
+	"msg": "success"
+}
+#######################################
+{
+"method": "savePerson", 
+"data": {
+        "deviceInfos": [
+            {
+                "deviceID": "19"
+            }
+        ],
+        "personInfos": [
+            {
+                "personID": "00000001",
+                "personType": 1,
+                "personName": "liuyong",
+                "sex": 0,
+                "cardNO": "12345678",
+                "personPhoto": "",
+                "frontFloor": "0000000000000004",
+                "backFloor": "0000000000000002",
+                "startTime": "2024-05-04 23:59:59",
+                "endTime": "2024-05-05 23:59:59"
+            }          
+        ]
+    },
+ "req_id": 3
+}
+-----------------------------------------------------------------------------
+{
+	"data": [{
+		"deviceID": "0000000001",
+		"personID": "00000001",
+		"errNO": 0
+	}, {
+		"deviceID": "0000000001",
+		"personID": "00000002",
+		"errNO": 0
+	}, {
+		"deviceID": "0000000002",
+		"personID": "00000001",
+		"errNO": 0
+	}, {
+		"deviceID": "0000000002",
+		"personID": "00000002",
+		"errNO": 0
+	}],
+	"req_id": 3,
+	"method": "savePerson",
+	"code": 0,
+	"msg": "success"
+}
+################################################
+{
+	"method": "delPerson",
+	"data": {
+		"deviceInfos": [{
+				"deviceID": "123456"
+			},
+			{
+				"deviceID": "789012"
+			}
+		],
+		"personInfos": [{
+				"personID": "AAAAAA"
+			},
+			{
+				"personID": "BBBBBBB"
+			}
+		]
+	},
+	"req_id": 4
+}
+--------------------------------------
+{
+	"data": [{
+		"deviceID": "123456",
+		"personID": "AAAAAA",
+		"errNO": 0
+	}, {
+		"deviceID": "123456",
+		"personID": "BBBBBBB",
+		"errNO": 0
+	}, {
+		"deviceID": "789012",
+		"personID": "AAAAAA",
+		"errNO": 0
+	}, {
+		"deviceID": "789012",
+		"personID": "BBBBBBB",
+		"errNO": 0
+	}],
+	"req_id": 4,
+	"method": "delPerson",
+	"code": 0,
+	"msg": "success"
+}
+#########################################
+{
+	"method": "clearPerson",
+	"data": 
+	[
+		{"deviceID":"12123232"},
+		{"deviceID":"2232323"}
+			
+	],
+	"req_id": 3
+}
+-----------------------------------------------------
+{
+	"data": [{
+		"deviceID": "12123232",
+		"personID": null,
+		"errNO": 0
+	}, {
+		"deviceID": "2232323",
+		"personID": null,
+		"errNO": 0
+	}],
+	"req_id": 5,
+	"method": "clearPerson",
+	"code": 0,
+	"msg": "success"
+}
+#######################################
+{
+	"method": "keepDoor",
+	"data": 
+	{
+		"deviceID": "12123232",
+		"robotID":"esdfdsfsddsf",
+		"keepOpenDoor":0
+	},
+	"req_id": 6
+}
+--------------------------------------------------------
+{
+	"data": null,
+	"req_id": 6,
+	"method": "keepDoor",
+	"code": 0,
+	"msg": "success"
+}
+
+####################################
+
+{
+	"method": "carCall",
+	"data": 
+	{
+		"deviceID": "1",
+		"robotID":"esdfdsfsddsf",
+		"carDoor":0,
+		"desDoor":4
+	},
+	"req_id": 6
+}
+--------------------------------------------------
+{
+	"data": null,
+	"req_id": 6,
+	"method": "carCall",
+	"code": 0,
+	"msg": "success"
+}
+008B0000001B0110000F000A140012000000000000000000000000000000000000
+######################################
+00 8B 00 00 00 
+1B //长度
+01  //设备号
+10 //固定cmd
+ 00 0F 00 0A 14 //内呼授权
+00 12 00 00 00 00 00 00 00 00 楼层信息  授权3，4楼
+00 00 00 00 00 00 00 00 00 00 楼层信息
+####################################
+008B0000001B01100019000A140006000000000000000000000000000000000000
+00 8B 00 00 00 
+1B 
+02 
+10
+00 19 00 0A 14 //内呼点亮
+00 00 00 00 00 00 00 00 00 00 
+02 00 00 00 00 00 00 00 00 00
+####################################
+00 8B 00 00 00 
+09 
+00 
+10 
+00 37 00 01 02 00 01
+############################
+
+

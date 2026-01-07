@@ -1,0 +1,1 @@
+1.管理员刷脸后，如果之前没有开启梯控的，就会开启梯控 ProcessManagerPushInfo 加入 DeviceList中加入=0判断

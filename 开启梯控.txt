@@ -1,0 +1,12 @@
+{
+	"method": "setParameter",
+	"data": [{
+			"deviceId": "1",
+			"liftMode": 1,
+			"eventReportEnabled": 1,
+			"stateIntervalTime": 60,
+			"devRestart": 0
+		}
+	],
+	"req_id": 2
+}

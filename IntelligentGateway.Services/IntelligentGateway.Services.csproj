@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DefineConstants>$(DefineConstants);TEST</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="IGTCPClient.cs" />
+    <Compile Remove="IGTCPClientMessageProcess.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HPSocket.Net" Version="6.0.1.1" />
+    <PackageReference Include="MQTTnet" Version="3.1.2" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="7.6.2" />
+    <PackageReference Include="System.IO.Ports" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IntelligentGateway.Data\IntelligentGateway.Data.csproj" />
+    <ProjectReference Include="..\IntelligentGateway.Model\IntelligentGateway.Model.csproj" />
+    <ProjectReference Include="..\IntelligentGateway.Tools\IntelligentGateway.Tools.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="HPSocket.Net">
+      <HintPath>..\IntelligentGateway\bin\Debug\net6.0\HPSocket.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Tokens">
+      <HintPath>D:\Develop\Nuget\Package\microsoft.identitymodel.tokens\6.35.0\lib\net6.0\Microsoft.IdentityModel.Tokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\IntelligentGateway\bin\Debug\net6.0\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IdentityModel.Tokens.Jwt">
+      <HintPath>D:\Develop\Nuget\Package\system.identitymodel.tokens.jwt\6.35.0\lib\net6.0\System.IdentityModel.Tokens.Jwt.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
